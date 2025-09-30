@@ -1,0 +1,23 @@
+<View>
+  <!-- Display the image -->
+  <Image name="image" value="$image"/>
+
+  <!-- Draw bounding boxes around fish -->
+  <RectangleLabels name="fish_label" toName="image">
+    <Label value="Salmon" background="#FF6347"/>       <!-- reddish -->
+    <Label value="Tuna" background="#1E90FF"/>         <!-- blue -->
+    <Label value="Cod" background="#32CD32"/>          <!-- green -->
+    <Label value="Other" background="#FFD700"/>        <!-- yellow -->
+  </RectangleLabels>
+
+  <!-- Optional: multi-choice tagging for image-level attributes -->
+  <Choices name="image_quality" toName="image" choice="multiple" showInLine="true">
+    <Choice value="Clear" />
+    <Choice value="Blurry" />
+    <Choice value="Partial" />
+    <Choice value="Multiple species" />
+  </Choices>
+
+  <!-- Optional: free text notes -->
+  <TextArea name="notes" toName="image" placeholder="Enter any observations here"/>
+</View>
