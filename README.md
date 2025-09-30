@@ -1,5 +1,5 @@
 
-Everything included in this folder to get started with labelstudio + local images
+Everything IS included in this folder to get started with labelstudio + local images
 ## For local labelstudio...
 `pip install labelstudio && python start labelstudio`
 create a project
@@ -9,8 +9,8 @@ upload images.json
 Images should show up on lablestudio
 
 ## For lablelstudio on remote machine..
+Start the http server in the images folder
 ```bash
-cd ~/Pictures/test_images
 python3 -m http.server 8001
 ngrok http 8001
 ```
@@ -24,5 +24,6 @@ Then, the images.json file will look like
 ]
 ```
 
-Upload this. It should point the remote lablestudio to your local files
+Upload this. It should point the remote lablestudio to your local files.
+
 ngrok is not good for a permanent solution.
